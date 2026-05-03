@@ -82,9 +82,6 @@ export default function HomePage() {
           </div>
 
           <div className="glass relative rounded-3xl p-8">
-            <div className="absolute -top-4 right-6 rounded-full bg-white px-4 py-1 text-sm font-medium text-[#071A3D]">
-              Premium Danışmanlık
-            </div>
             <div className="rounded-2xl bg-gradient-to-br from-white/25 to-white/5 p-8">
               <div className="relative mb-6 h-64 overflow-hidden rounded-2xl">
                 <Image
